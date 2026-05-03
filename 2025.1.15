@@ -1,0 +1,18 @@
+Requirement already satisfied: yt-dlp in c:\users\w0611\appdata\local\programs\python\python313\lib\site-packages (2026.3.17)
+Collecting aiofiles==24.1.0
+  Downloading aiofiles-24.1.0-py3-none-any.whl.metadata (10 kB)
+Collecting python-multipart==0.0.20
+  Downloading python_multipart-0.0.20-py3-none-any.whl.metadata (1.8 kB)
+Downloading aiofiles-24.1.0-py3-none-any.whl (15 kB)
+Downloading python_multipart-0.0.20-py3-none-any.whl (24 kB)
+Installing collected packages: python-multipart, aiofiles
+  Attempting uninstall: python-multipart
+    Found existing installation: python-multipart 0.0.27
+    Uninstalling python-multipart-0.0.27:
+      Successfully uninstalled python-multipart-0.0.27
+  Attempting uninstall: aiofiles
+    Found existing installation: aiofiles 25.1.0
+    Uninstalling aiofiles-25.1.0:
+      Successfully uninstalled aiofiles-25.1.0
+
+Successfully installed aiofiles-24.1.0 python-multipart-0.0.20

@@ -1,0 +1,7 @@
+fastapi[standard]>=0.116.0
+uvicorn[standard]>=0.35.0
+pydantic>=2.11.0
+yt-dlp>=2025.4.1
+demucs>=4.0.0
+aiofiles>=24.1.0
+python-multipart>=0.0.20

@@ -1,0 +1,11 @@
+{
+  "files": ["**/*.py"],
+  "__pycache__": {},
+  "*.pyc": {},
+  "venv/": {},
+  ".venv/": {},
+  "downloads/": {},
+  "temp/": {},
+  "node_modules/": {},
+  "dist/": {}
+}
