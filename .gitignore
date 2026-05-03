@@ -1,11 +1,8 @@
-{
-  "files": ["**/*.py"],
-  "__pycache__": {},
-  "*.pyc": {},
-  "venv/": {},
-  ".venv/": {},
-  "downloads/": {},
-  "temp/": {},
-  "node_modules/": {},
-  "dist/": {}
-}
+node_modules/
+venv/
+__pycache__/
+*.pyc
+downloads/
+temp/
+dist/
+frontend/node_modules/
